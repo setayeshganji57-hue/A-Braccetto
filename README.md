@@ -8,7 +8,7 @@ A small website with three pages, written in Italian:
 | `grazie.html` | The "thank you" page people see after sending the form |
 | `privacy.html` | The privacy notice. **It is a DRAFT: a lawyer must check it before you publish.** |
 | `css/style.css` | The look of the site: colours, fonts, spacing |
-| `js/form.js` | Shows clear Italian error messages when a form field is missing |
+| `js/form.js` | Shows clear Italian error messages, sends the form, then opens `grazie.html` |
 | `images/` | Three placeholder images for the sample pages |
 
 There is no build step, database or login. The files are the website.
@@ -19,7 +19,8 @@ There is no build step, database or login. The files are the website.
 
 **Easiest way:** double-click `index.html`. It opens in your browser.
 Everything works this way except actually sending the form, which only works
-once the site is on Netlify.
+once you have added your Web3Forms key (step 5). Until then, pressing the
+button shows the message "Il modulo non è ancora attivo".
 
 **Optional, closer to the real thing:** if your computer has Python (most Macs do),
 open the Terminal in this folder and type:
@@ -102,42 +103,65 @@ The three files in `images/` are placeholders.
 
 ---
 
-## 5. Publish on Netlify
+## 5. Publish on Vercel (with Web3Forms for the form)
 
-**Before publishing:** fill in all `[BRACKETS]` and have the privacy notice
-checked by a lawyer. Then remove the dashed "BOZZA" box at the top of
-`privacy.html`.
+The site lives on **GitHub** (the files) and is published by **Vercel**
+(the website). Vercel cannot receive form requests by itself, so the form
+sends them to **Web3Forms**, a free service that emails each request to you.
 
-1. Create a free account at <https://www.netlify.com>.
-2. In Netlify, go to **Add new site → Deploy manually**.
-3. Drag **the whole folder** (the one containing `index.html`) onto the page.
-   After a few seconds Netlify gives you an address like
-   `something.netlify.app`.
-4. **Turn on forms:** in your site, go to **Forms** and click
-   **Enable form detection**. Then **upload the folder again** (Deploys →
-   drag the folder again), because Netlify only finds the form during an upload.
-5. Under **Forms** you should now see a form called `richiesta-copia`.
-6. **Get an email for each request:** go to
-   **Site configuration → Notifications → Emails and webhooks → Form submission notifications**
-   and add your email address.
-7. **Test it:** send the form once yourself from the live site. You should land
-   on the "Grazie" page, and the request should appear under **Forms**.
+**Before sharing the site with care homes:** fill in all `[BRACKETS]` and have
+the privacy notice checked by a lawyer. Then remove the dashed "BOZZA" box at
+the top of `privacy.html`.
 
-Netlify's menu names change from time to time. If you can't find an item,
-search for "Netlify Forms" in their documentation.
+### 5a. Connect Vercel to GitHub (once)
 
-**Spam protection** is already built in: a hidden field (`bot-field`) that only
-robots fill in. Netlify discards those submissions automatically.
+1. Log in at <https://vercel.com> (choosing **Continue with GitHub** is easiest).
+2. Click **Add New… → Project**, find **A-Braccetto** and click **Import**.
+   If you already created an empty project, open it and go to
+   **Settings → Git → Connect Git Repository** instead.
+3. Settings:
+   - **Framework Preset:** `Other`
+   - **Root Directory:** leave as it is (`./`)
+   - **Build Command** and **Output Directory:** leave empty (no build step)
+4. Click **Deploy**. Vercel gives you an address like `a-braccetto.vercel.app`.
 
-**Your own domain** (e.g. `abraccetto.it`): in Netlify, go to **Domain management → Add a domain**.
+From then on, **every change saved to the `main` branch on GitHub is published
+automatically**. Changes on other branches get a private "Preview" address
+for testing first.
 
-**Updating the site later:** edit the files, then drag the folder again into
-**Deploys**.
+### 5b. Get your Web3Forms key (once)
+
+1. Go to <https://web3forms.com> and enter the email address where you want to
+   receive the requests. They email you an **Access Key** (a long code).
+2. In `index.html`, find `[WEB3FORMS_ACCESS_KEY]` and replace it with your key,
+   keeping the quotes: `value="your-long-code"`.
+   This key is meant to be visible in the page: it only lets people *send* you
+   requests, not read them.
+3. Save the change to GitHub. You can edit the file directly on github.com:
+   open `index.html`, click the pencil icon, make the change and click
+   **Commit changes**. Vercel republishes the site within a minute.
+4. **Test it:** send the form once from the live site. You should land on the
+   "Grazie" page and receive an email from Web3Forms.
+
+Check the current free-plan limits on the Web3Forms website (about 250
+requests a month at the time of writing). Menu names on Vercel and
+Web3Forms change from time to time; if you can't find an item, search
+their help pages.
+
+**Spam protection:** the form has a hidden box (`botcheck`) that only robots
+tick. Those requests are not sent.
+
+**If sending fails** (no internet, service down), visitors see a message asking
+them to try again or to email you at `[EMAIL DI CONTATTO]`.
+
+**Your own domain** (e.g. `abraccetto.it`): in Vercel, open the project and go
+to **Settings → Domains**.
 
 ---
 
 ## What is intentionally *not* on this site
 
 No cookies, analytics, chat, shop, blog or dark mode. The privacy notice
-says the site uses no tracking. If you ever add analytics, update the privacy
-notice and check whether you need a cookie banner.
+says the site uses no tracking. Do not switch on Vercel's "Analytics" or
+"Speed Insights" features unless you also update the privacy notice and
+check whether you need a cookie banner.

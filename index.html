@@ -232,17 +232,21 @@
         <p>Compilate il modulo: vi ricontatteremo entro [TEMPI DI RISPOSTA] per confermare l'indirizzo di spedizione.</p>
 
         <!--
-          Netlify Forms: the attributes data-netlify, netlify-honeypot and the
-          hidden "form-name" field must stay as they are. After sending,
-          visitors are taken to grazie.html (the "action" attribute).
+          FORM SERVICE (Web3Forms): Vercel cannot receive forms by itself, so
+          requests are sent to Web3Forms, which emails them to you.
+          Replace [WEB3FORMS_ACCESS_KEY] below with the key Web3Forms emails you
+          (see README.md, step 5). Keep the quotes around it.
+          After a successful send, js/form.js opens grazie.html.
         -->
-        <form class="form" name="richiesta-copia" method="POST" action="grazie.html"
-              data-netlify="true" netlify-honeypot="bot-field" data-validate>
-          <input type="hidden" name="form-name" value="richiesta-copia">
+        <form class="form" name="richiesta-copia" method="POST" action="https://api.web3forms.com/submit"
+              data-validate data-success-page="grazie.html">
+          <input type="hidden" name="access_key" value="[WEB3FORMS_ACCESS_KEY]">
+          <input type="hidden" name="subject" value="Nuova richiesta di copia gratuita – A Braccetto">
+          <input type="hidden" name="from_name" value="Sito A Braccetto">
 
-          <!-- Anti-spam field: invisible to people, only bots fill it in -->
+          <!-- Anti-spam field: invisible to people, only bots tick it -->
           <p class="honeypot" aria-hidden="true">
-            <label>Non compilate questo campo: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+            <label>Non selezionate questa casella: <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label>
           </p>
 
           <!-- Error summary, filled in by js/form.js -->
@@ -250,6 +254,11 @@
             <h3>Controllate questi campi:</h3>
             <ul></ul>
           </div>
+
+          <!-- Message shown if sending fails, filled in by js/form.js -->
+          <div class="form__status" id="form-stato" role="alert"
+               data-msg-failed="Non è stato possibile inviare la richiesta. Controllate la connessione e riprovate tra qualche minuto, oppure scriveteci a [EMAIL DI CONTATTO]."
+               data-msg-not-configured="Il modulo non è ancora attivo: manca la chiave del servizio di invio (vedi README.md)."></div>
 
           <p class="form__required-note">I campi contrassegnati con <span class="req" aria-hidden="true">*</span><span class="visually-hidden">asterisco</span> sono obbligatori.</p>
 
@@ -327,7 +336,7 @@
             </div>
 
             <div class="form__submit">
-              <button class="button" type="submit">Richiedi una copia gratuita</button>
+              <button class="button" type="submit" data-sending-text="Invio in corso…">Richiedi una copia gratuita</button>
             </div>
           </div>
         </form>

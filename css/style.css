@@ -915,3 +915,23 @@ main:focus {
 .leaf {
   fill: var(--color-detail);
 }
+
+/* Message shown if the form could not be sent */
+.form__status:empty {
+  display: none;
+}
+
+.form__status {
+  margin-bottom: 1.5rem;
+  padding: 1rem 1.25rem;
+  border: 3px solid var(--color-error);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  font-weight: 600;
+  color: var(--color-error);
+}
+
+.button:disabled {
+  cursor: wait;
+  opacity: 0.85;
+}
