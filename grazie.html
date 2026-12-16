@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Richiesta ricevuta – A Braccetto</title>
   <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FAF5EC">
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -22,31 +23,64 @@
         </svg>
         A Braccetto
       </a>
+      <nav class="site-nav" aria-label="Sezioni del sito">
+        <ul>
+          <li><a href="index.html#dentro">Cosa c'è dentro</a></li>
+          <li><a href="index.html#come-funziona">Come funziona</a></li>
+          <li><a href="index.html#domande">Domande</a></li>
+        </ul>
+      </nav>
+      <a class="button button--header" href="index.html#richiesta">Copia gratuita</a>
     </div>
   </header>
 
   <main id="contenuto" tabindex="-1">
     <section class="thanks">
-      <div class="container container--narrow">
-        <svg class="logo__mark" viewBox="0 0 48 30" aria-hidden="true" focusable="false">
-          <circle class="ring-a" cx="17" cy="15" r="11"/>
-          <circle class="ring-b" cx="31" cy="15" r="11"/>
-          <path class="ring-a" d="M24 6.51 A11 11 0 0 1 28 15"/>
-        </svg>
-        <h1>Grazie, abbiamo ricevuto la vostra richiesta</h1>
-        <p>Vi ricontatteremo entro [TEMPI DI RISPOSTA] all'indirizzo email che ci avete indicato, per confermare l'indirizzo a cui spedire la copia gratuita di A Braccetto.</p>
-        <p>Se nel frattempo volete scriverci, potete farlo a [EMAIL DI CONTATTO].</p>
-        <a class="button button--outline" href="index.html">Torna alla pagina iniziale</a>
+      <div class="container">
+        <div class="thanks__card">
+          <svg class="thanks__mark" viewBox="0 0 48 30" aria-hidden="true" focusable="false">
+            <circle class="ring-a" cx="17" cy="15" r="11"/>
+            <circle class="ring-b" cx="31" cy="15" r="11"/>
+            <path class="ring-a" d="M24 6.51 A11 11 0 0 1 28 15"/>
+          </svg>
+          <p class="eyebrow">Richiesta ricevuta</p>
+          <h1>Grazie, abbiamo ricevuto la vostra richiesta</h1>
+          <p>Vi ricontatteremo entro [TEMPI DI RISPOSTA] all'indirizzo email che ci avete indicato, per confermare l'indirizzo a cui spedire la copia gratuita di A Braccetto.</p>
+          <p>Se nel frattempo volete scriverci, potete farlo a [EMAIL DI CONTATTO].</p>
+          <a class="button button--outline" href="index.html">Torna alla pagina iniziale</a>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <p class="site-footer__name">A Braccetto</p>
-      <p>Rivista mensile di intrattenimento e conversazione per RSA e case di riposo.</p>
-      <p class="site-footer__legal">[RAGIONE SOCIALE] · P. IVA [PARTITA IVA] · [INDIRIZZO SEDE] · [EMAIL DI CONTATTO]</p>
-      <p><a href="privacy.html">Informativa privacy</a></p>
+      <div class="site-footer__grid">
+        <div>
+          <a class="logo" href="index.html">
+            <svg class="logo__mark" viewBox="0 0 48 30" aria-hidden="true" focusable="false">
+              <circle class="ring-a" cx="17" cy="15" r="11"/>
+              <circle class="ring-b" cx="31" cy="15" r="11"/>
+              <path class="ring-a" d="M24 6.51 A11 11 0 0 1 28 15"/>
+            </svg>
+            A Braccetto
+          </a>
+          <p class="site-footer__tagline">Rivista mensile di intrattenimento e conversazione per RSA e case di riposo.</p>
+        </div>
+        <nav aria-label="Link utili">
+          <ul class="site-footer__links">
+            <li><a href="index.html#richiesta">Richiedi una copia gratuita</a></li>
+            <li><a href="index.html#domande">Domande frequenti</a></li>
+            <li><a href="privacy.html">Informativa privacy</a></li>
+          </ul>
+        </nav>
+        <div>
+          <p>Scriveteci:<br>[EMAIL DI CONTATTO]</p>
+        </div>
+      </div>
+      <div class="site-footer__legal">
+        <p>[RAGIONE SOCIALE] · P. IVA [PARTITA IVA] · [INDIRIZZO SEDE]</p>
+      </div>
     </div>
   </footer>
 
