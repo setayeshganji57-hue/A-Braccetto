@@ -92,8 +92,6 @@ html {
 body {
   margin: 0;
   background-color: var(--color-background);
-  /* very subtle paper grain */
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.23 0 0 0 0 0.16 0 0 0 0 0.12 0 0 0 0.05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   color: var(--color-text);
   font-family: var(--font-body);
   font-size: var(--text-base);
@@ -137,11 +135,6 @@ h3 {
 
 p {
   margin: 0 0 var(--space-3);
-}
-
-em.accent {
-  font-style: italic;
-  color: var(--color-primary);
 }
 
 a {
@@ -223,17 +216,9 @@ main:focus {
   align-items: center;
   gap: var(--space-2);
   margin-bottom: var(--space-3);
-  font-family: var(--font-heading);
-  font-style: italic;
-  font-size: var(--text-lg);
+  font-size: var(--text-base);
+  font-weight: 600;
   color: var(--color-detail);
-}
-
-.eyebrow::before {
-  content: "";
-  width: 2rem;
-  height: 2px;
-  background: currentColor;
 }
 
 .section--dark .eyebrow {
@@ -246,9 +231,9 @@ main:focus {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.6rem;
+  gap: 0.5rem;
   min-height: var(--button-height);
-  padding: 0.75rem 1.6rem;
+  padding: 0.75rem 1.5rem;
   border: 2px solid var(--color-primary);
   border-radius: var(--radius);
   background: var(--color-primary);
@@ -261,7 +246,7 @@ main:focus {
   text-align: center;
   text-decoration: none;
   cursor: pointer;
-  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+  transition: background-color 0.15s ease-out, border-color 0.15s ease-out, box-shadow 0.15s ease-out;
 }
 
 .button:hover {
@@ -272,15 +257,7 @@ main:focus {
   text-decoration: none;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .button:hover {
-    transform: translateY(-1px);
-  }
-}
-
-.button__arrow {
-  width: 1.1rem;
-  height: 1.1rem;
+.button .icon {
   flex-shrink: 0;
 }
 
@@ -303,7 +280,7 @@ main:focus {
 
 .button--header {
   min-height: 3rem;
-  padding: 0.5rem 1.1rem;
+  padding: 0.5rem 1rem;
 }
 
 /* ---------- Header (sticky) ----------------------------------------------- */
@@ -334,7 +311,7 @@ main:focus {
 .logo {
   display: inline-flex;
   align-items: center;
-  gap: 0.55rem;
+  gap: 0.5rem;
   min-height: 48px;
   font-family: var(--font-heading);
   font-size: 1.45rem;
@@ -350,7 +327,7 @@ main:focus {
 }
 
 .logo__mark {
-  width: 2.1rem;
+  width: 2rem;
   flex-shrink: 0;
 }
 
@@ -370,7 +347,7 @@ main:focus {
   display: inline-flex;
   align-items: center;
   min-height: 48px;
-  padding: 0 0.85rem;
+  padding: 0 0.75rem;
   border-radius: var(--radius);
   color: var(--color-text);
   text-decoration: none;
@@ -444,12 +421,17 @@ main:focus {
   fill: var(--color-detail);
 }
 
+/* every line icon: 24px, 1.5px stroke, colour of its text role */
+.icon * {
+  vector-effect: non-scaling-stroke;
+}
+
 .icon {
-  width: 3rem;
-  height: 3rem;
+  width: 1.5rem;
+  height: 1.5rem;
   fill: none;
   stroke: currentColor;
-  stroke-width: 2;
+  stroke-width: 1.5;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
@@ -489,34 +471,8 @@ main:focus {
   font-weight: 600;
 }
 
-.assurances {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-2) var(--space-4);
-  margin: var(--space-5) 0 0;
-  padding: 0;
-  list-style: none;
-  color: var(--color-text-soft);
-}
-
-.assurances li {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-2);
-}
-
-.assurances svg {
-  width: 1.25rem;
-  height: 1.25rem;
-  flex-shrink: 0;
-  fill: none;
-  stroke: var(--color-detail);
-  stroke-width: 2.5;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-/* Magazine stack drawn in CSS (no photo) */
+/* Hero moment: the magazine itself, drawn in CSS (no photo).
+   Cover lines come from the approved section descriptions. */
 .stack {
   position: relative;
   width: min(80%, 24rem);
@@ -536,7 +492,7 @@ main:focus {
 .stack__page--back {
   transform: rotate(7deg) translate(6%, 2%);
   background:
-    repeating-linear-gradient(to bottom, transparent 0 22px, var(--color-line) 22px 24px) 12% 58% / 76% 30% no-repeat,
+    repeating-linear-gradient(to bottom, transparent 0 20px, var(--color-line) 20px 24px) 12% 60% / 76% 28% no-repeat,
     linear-gradient(var(--color-detail-tint), var(--color-detail-tint)) 12% 12% / 76% 36% no-repeat,
     var(--color-surface);
 }
@@ -544,8 +500,8 @@ main:focus {
 .stack__page--middle {
   transform: rotate(-4deg) translate(-4%, 1%);
   background:
-    repeating-linear-gradient(to bottom, transparent 0 22px, var(--color-line) 22px 24px) 12% 60% / 76% 28% no-repeat,
-    linear-gradient(var(--color-primary-tint), var(--color-primary-tint)) 12% 12% / 76% 38% no-repeat,
+    repeating-linear-gradient(to bottom, transparent 0 20px, var(--color-line) 20px 24px) 12% 60% / 76% 28% no-repeat,
+    linear-gradient(var(--color-band), var(--color-band)) 12% 12% / 76% 36% no-repeat,
     var(--color-surface);
 }
 
@@ -554,7 +510,7 @@ main:focus {
   inset: 0;
   display: flex;
   flex-direction: column;
-  padding: 1.4rem 1.3rem 1.2rem;
+  padding: 1.5rem 1.25rem 1.25rem;
   background: var(--color-surface);
   border: 1px solid var(--color-line);
   border-radius: var(--radius-sm);
@@ -564,98 +520,141 @@ main:focus {
 
 .cover__top {
   display: flex;
-  justify-content: space-between;
   gap: 0.5rem;
-  padding-bottom: 0.45rem;
-  border-bottom: 1px solid var(--color-detail);
-  font-size: 0.7rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--color-text);
+  font-size: 0.75rem;
   white-space: nowrap;
-  color: var(--color-detail);
+  color: var(--color-text-soft);
 }
 
 .cover__title {
-  margin: 0.9rem 0 0.15rem;
+  margin: 0.75rem 0 0;
   font-family: var(--font-heading);
-  font-size: clamp(2.1rem, 1.6rem + 2vw, 2.9rem);
+  font-size: clamp(2.25rem, 1.75rem + 2vw, 3rem);
   font-weight: 600;
-  line-height: 0.95;
+  line-height: 1;
   letter-spacing: -0.02em;
 }
 
 .cover__subtitle {
+  margin-top: 0.25rem;
   font-family: var(--font-heading);
-  font-style: italic;
   font-size: 1rem;
-  color: var(--color-primary);
+  color: var(--color-text-soft);
 }
 
-.cover__art {
+.cover__story {
   position: relative;
   flex: 1;
-  display: grid;
-  place-items: center;
+  display: flex;
+  flex-direction: column;
   margin: 0.75rem 0;
-  border-radius: 999px 999px var(--radius-sm) var(--radius-sm);
+  padding: 1rem;
+  border-radius: var(--radius-sm);
   background: var(--color-primary-tint);
+  overflow: hidden;
 }
 
-.cover__art svg {
-  width: 70%;
+.cover__num,
+.cover__lines b {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  color: var(--color-primary);
+  font-variant-numeric: lining-nums;
 }
 
-.cover__list {
+.cover__num {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.cover__kicker {
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+  color: var(--color-primary-dark);
+}
+
+.cover__headline {
+  max-width: 9em;
+  margin-top: 0.25rem;
+  font-family: var(--font-heading);
+  font-size: clamp(1.375rem, 1.1rem + 1vw, 1.75rem);
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.cover__drawing {
+  align-self: flex-end;
+  width: 38%;
+  margin-top: auto;
+  color: var(--color-text);
+}
+
+.cover__drawing * {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.cover__drawing .chalk {
+  stroke: var(--color-surface);
+}
+
+.cover__drawing .slate {
+  fill: var(--color-detail);
+  stroke: none;
+}
+
+.cover__lines {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.2rem 0.75rem;
-  padding-top: 0.55rem;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0.5rem 0 0;
+  list-style: none;
   border-top: 1px solid var(--color-line);
   font-family: var(--font-heading);
-  font-size: 0.85rem;
+  font-size: 0.875rem;
   line-height: 1.3;
 }
 
-.cover__list b {
-  color: var(--color-detail);
-  font-weight: 600;
-  margin-right: 0.2rem;
+.cover__lines b {
+  display: inline-block;
+  width: 1.75rem;
 }
 
 .stamp {
   position: absolute;
-  bottom: 22%;
-  left: -1.75rem;
-  width: 6.25rem;
-  height: 6.25rem;
-  transform: rotate(12deg);
-  filter: drop-shadow(0 4px 10px rgba(58, 42, 32, 0.18));
+  top: -1.5rem;
+  right: -1rem;
+  width: 5.5rem;
+  height: 5.5rem;
+  display: grid;
+  place-content: center;
+  border-radius: 50%;
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  text-align: center;
+  line-height: 1.15;
+  transform: rotate(-8deg);
 }
 
-.stamp__bg {
-  fill: var(--color-primary);
+.stamp span {
+  font-size: 0.75rem;
 }
 
-.stamp__ring {
-  fill: none;
-  stroke: var(--color-on-primary);
-  stroke-width: 1;
-  stroke-dasharray: 2 3;
+@media (min-width: 56rem) {
+  .stamp span {
+    font-size: 0.875rem;
+  }
 }
 
-.stamp__text {
-  fill: var(--color-on-primary);
-  font-family: var(--font-body);
-  font-size: 11.5px;
-  font-weight: 700;
-  letter-spacing: 2.4px;
-}
-
-.stamp__big {
-  fill: var(--color-on-primary);
+.stamp strong {
   font-family: var(--font-heading);
-  font-size: 22px;
-  font-style: italic;
+  font-size: 1.25rem;
   font-weight: 600;
 }
 
@@ -672,24 +671,18 @@ main:focus {
   margin: 0 auto var(--space-4);
   font-family: var(--font-heading);
   font-size: var(--text-2xl);
-  font-style: italic;
   line-height: 1.3;
   text-wrap: balance;
 }
 
 .empathy__quote span {
-  color: var(--color-primary-dark);
+  display: block;
 }
 
 .empathy__text {
   max-width: 38rem;
   margin: 0 auto;
   color: var(--color-text-soft);
-}
-
-.empathy__ornament {
-  width: 7rem;
-  margin: 0 auto var(--space-4);
 }
 
 /* ---------- Sommario (what is inside) ------------------------------------- */
@@ -719,19 +712,8 @@ main:focus {
   font-variant-numeric: lining-nums;
 }
 
-.sommario__head {
-  display: flex;
-  align-items: center;
-  gap: var(--space-3);
-}
-
-.sommario__head h3 {
+.sommario__item h3 {
   margin: 0;
-}
-
-.sommario__icon {
-  display: none;
-  color: var(--color-detail);
 }
 
 .sommario__item p {
@@ -797,20 +779,9 @@ main:focus {
   box-shadow: var(--shadow-sm);
 }
 
-.benefit__icon {
-  display: inline-grid;
-  place-items: center;
-  width: 4rem;
-  height: 4rem;
+.benefit .icon {
   margin-bottom: var(--space-4);
-  border-radius: 50%;
-  background: var(--color-detail-tint);
   color: var(--color-detail);
-}
-
-.benefit__icon .icon {
-  width: 2.25rem;
-  height: 2.25rem;
 }
 
 .benefit p {
@@ -846,13 +817,13 @@ main:focus {
   height: 3.5rem;
   display: grid;
   place-items: center;
+  border: 2px solid var(--color-detail);
   border-radius: 50%;
-  background: var(--color-primary);
-  color: var(--color-on-primary);
+  background: var(--color-background);
+  color: var(--color-text);
   font-family: var(--font-heading);
   font-size: var(--text-xl);
   font-weight: 600;
-  box-shadow: 0 0 0 6px var(--color-background);
 }
 
 /* connecting line between the numbers */
@@ -867,7 +838,7 @@ main:focus {
 }
 
 .step h3 {
-  padding-top: 0.6rem;
+  padding-top: 0.75rem;
   margin-bottom: var(--space-2);
 }
 
@@ -960,9 +931,7 @@ main:focus {
 
 .request {
   padding: var(--space-7) 0;
-  background:
-    radial-gradient(ellipse at 0% 0%, var(--color-primary-tint), transparent 55%),
-    var(--color-band);
+  background: var(--color-band);
 }
 
 .request__grid {
@@ -992,9 +961,9 @@ main:focus {
   content: counter(next);
   position: absolute;
   left: 0;
-  top: 0.05rem;
-  width: 1.9rem;
-  height: 1.9rem;
+  top: 0.125rem;
+  width: 2rem;
+  height: 2rem;
   display: grid;
   place-items: center;
   border: 2px solid var(--color-detail);
@@ -1008,10 +977,9 @@ main:focus {
 .vision {
   margin: 0;
   padding-left: var(--space-4);
-  border-left: 3px solid var(--color-primary);
+  border-left: 2px solid var(--color-detail);
   font-family: var(--font-heading);
   font-size: var(--text-lg);
-  font-style: italic;
   line-height: 1.45;
 }
 
@@ -1061,7 +1029,7 @@ main:focus {
 .field textarea {
   width: 100%;
   min-height: 3.25rem;
-  padding: 0.7rem 0.9rem;
+  padding: 0.75rem 1rem;
   border: 2px solid var(--color-border);
   border-radius: var(--radius);
   background: var(--color-surface);
@@ -1069,7 +1037,7 @@ main:focus {
   font-family: var(--font-body);
   font-size: var(--text-base);
   line-height: 1.4;
-  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  transition: border-color 0.15s ease-out;
 }
 
 .field input:hover,
@@ -1137,7 +1105,7 @@ main:focus {
   flex-shrink: 0;
   width: 1.75rem;
   height: 1.75rem;
-  margin: 0.05rem 0 0;
+  margin: 0.125rem 0 0;
   accent-color: var(--color-primary);
   cursor: pointer;
 }
@@ -1159,14 +1127,10 @@ main:focus {
   color: var(--color-text-soft);
 }
 
-.form__reassure svg {
-  margin-top: 0.2rem;
-  width: 1.25rem;
-  height: 1.25rem;
+.form__reassure .icon {
+  margin-top: 0.125rem;
   flex-shrink: 0;
-  fill: none;
-  stroke: var(--color-detail);
-  stroke-width: 2;
+  color: var(--color-detail);
   stroke-linecap: round;
   stroke-linejoin: round;
 }
@@ -1265,11 +1229,6 @@ main:focus {
   box-shadow: var(--shadow-lg);
 }
 
-.thanks__mark {
-  width: 5.5rem;
-  margin: 0 auto var(--space-4);
-}
-
 .thanks h1 {
   font-size: var(--text-3xl);
 }
@@ -1352,6 +1311,18 @@ main:focus {
   .promise {
     padding: var(--space-4);
   }
+
+  .cover__title {
+    font-size: 2rem;
+  }
+
+  .cover__story {
+    padding: 0.75rem;
+  }
+
+  .cover__drawing {
+    display: none;
+  }
 }
 
 /* ---------- Larger screens ----------------------------------------------- */
@@ -1377,10 +1348,6 @@ main:focus {
 
   .form__fields--two {
     grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
-  }
-
-  .sommario__icon {
-    display: block;
   }
 
   .promise {
@@ -1418,9 +1385,10 @@ main:focus {
   }
 
   .stamp {
-    left: -3.25rem;
-    width: 7.5rem;
-    height: 7.5rem;
+    top: -2.5rem;
+    right: -2.5rem;
+    width: 7rem;
+    height: 7rem;
   }
 
   .empathy {

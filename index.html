@@ -42,59 +42,43 @@
       <div class="container hero__grid">
         <div>
           <p class="eyebrow">Rivista mensile per RSA e case di riposo</p>
-          <h1 id="titolo-hero">Una rivista da sfogliare <em class="accent">insieme</em>, ogni mese</h1>
+          <h1 id="titolo-hero">Una rivista da sfogliare insieme, ogni mese</h1>
           <p class="hero__lead">A Braccetto è una rivista stampata pensata per gli ospiti delle RSA e delle case di riposo: ricordi, giochi, canzoni e tradizioni, spunti per conversare. Per chi organizza le attività in struttura è un appuntamento pronto da proporre, in gruppo o a tu per tu.</p>
           <div class="hero__actions">
             <a class="button button--large" href="#richiesta">
               Richiedi una copia gratuita
-              <svg class="button__arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
             <a class="hero__secondary" href="#dentro">Scoprite cosa c'è dentro</a>
           </div>
-          <ul class="assurances">
-            <li><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10.5l4 4 8-9"/></svg>Gratuita e senza impegno</li>
-            <li><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10.5l4 4 8-9"/></svg>Spedita alla vostra struttura</li>
-            <li><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10.5l4 4 8-9"/></svg>Nessun dato degli ospiti richiesto</li>
-          </ul>
         </div>
 
         <!-- Illustration drawn with CSS and SVG: no photo -->
-        <div class="stack" role="img" aria-label="Illustrazione: la copertina di A Braccetto con alcune pagine interne e il timbro Copia di prova gratuita">
+        <div class="stack" role="img" aria-label="Illustrazione: la copertina di un numero di A Braccetto, con i titoli La scuola di una volta, Proverbi da completare, La musica di una volta e Domande per avviare un dialogo, e il bollino Copia di prova gratuita">
           <div class="stack__page stack__page--back"></div>
           <div class="stack__page stack__page--middle"></div>
           <div class="cover">
-            <div class="cover__top"><span>Rivista mensile</span><span>Numero di prova</span></div>
+            <div class="cover__top"><span>Rivista mensile</span></div>
             <div class="cover__title">A Braccetto</div>
             <div class="cover__subtitle">Da sfogliare insieme</div>
-            <div class="cover__art">
-              <svg viewBox="0 0 120 80" aria-hidden="true" focusable="false">
-                <path class="leaf-stem" d="M8 70 C 40 62, 80 58, 112 64"/>
-                <ellipse class="leaf" cx="30" cy="61" rx="7" ry="3" transform="rotate(-25 30 61)"/>
-                <ellipse class="leaf" cx="52" cy="62" rx="7" ry="3" transform="rotate(20 52 62)"/>
-                <ellipse class="leaf" cx="72" cy="57" rx="7" ry="3" transform="rotate(-20 72 57)"/>
-                <ellipse class="leaf" cx="92" cy="62" rx="7" ry="3" transform="rotate(20 92 62)"/>
-                <circle class="ring-a ring--big" cx="47" cy="30" r="20"/>
-                <circle class="ring-b ring--big" cx="73" cy="30" r="20"/>
-                <path class="ring-a ring--big" d="M60 14.84 A20 20 0 0 1 67 30"/>
+            <div class="cover__story">
+              <span class="cover__num">01</span>
+              <span class="cover__kicker">Ricordi</span>
+              <span class="cover__headline">La scuola di una volta</span>
+              <svg class="cover__drawing" viewBox="0 0 120 96" aria-hidden="true" focusable="false">
+                <rect class="slate" x="14" y="22" width="92" height="64" rx="3"/>
+                <rect x="10" y="18" width="100" height="72" rx="5"/>
+                <path d="M44 18 L60 4 L76 18"/>
+                <path class="chalk" d="M26 40c6-6 10 6 16 0s10 6 16 0M26 56h40M26 68h28"/>
               </svg>
             </div>
-            <div class="cover__list">
-              <span><b>01</b>Ricordi</span>
-              <span><b>02</b>Quiz e giochi</span>
-              <span><b>03</b>Canzoni e tradizioni</span>
-              <span><b>04</b>Conversazione</span>
-            </div>
+            <ul class="cover__lines">
+              <li><b>02</b>Proverbi da completare</li>
+              <li><b>03</b>La musica di una volta</li>
+              <li><b>04</b>Domande per avviare un dialogo</li>
+            </ul>
           </div>
-          <svg class="stamp" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
-            <defs><path id="stamp-circle" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
-            <circle class="stamp__bg" cx="60" cy="60" r="58"/>
-            <circle class="stamp__ring" cx="60" cy="60" r="53"/>
-            <text class="stamp__text"><textPath href="#stamp-circle">COPIA DI PROVA · GRATUITA ·</textPath></text>
-            <g transform="translate(42 51) scale(0.75)">
-              <circle cx="17" cy="15" r="11" fill="none" stroke="#FFFFFF" stroke-width="3"/>
-              <circle cx="31" cy="15" r="11" fill="none" stroke="#FFFFFF" stroke-width="3"/>
-            </g>
-          </svg>
+          <div class="stamp"><span>Copia di prova</span><strong>gratuita</strong></div>
         </div>
       </div>
     </section>
@@ -102,11 +86,6 @@
     <!-- ===================== EMPATIA ===================== -->
     <section class="empathy" aria-labelledby="titolo-empatia">
       <div class="container">
-        <svg class="empathy__ornament" viewBox="0 0 120 30" aria-hidden="true" focusable="false">
-          <path class="leaf-stem" d="M4 15 H 46 M 74 15 H 116"/>
-          <circle class="ring-a" cx="53" cy="15" r="9"/>
-          <circle class="ring-b" cx="67" cy="15" r="9"/>
-        </svg>
         <h2 id="titolo-empatia" class="empathy__quote">Il tempo per preparare è poco. <span>La voglia di proporre qualcosa di bello, tanta.</span></h2>
         <p class="empathy__text">Chi organizza le attività in struttura lo sa: ogni settimana servono temi nuovi, materiali da preparare, idee da adattare al gruppo. A Braccetto vi porta ogni mese contenuti già pronti e curati, da sfogliare insieme agli ospiti.</p>
       </div>
@@ -123,34 +102,22 @@
         <ol class="sommario">
           <li class="sommario__item">
             <span class="sommario__num" aria-hidden="true">01</span>
-            <div class="sommario__head">
-              <svg class="icon sommario__icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="8" y="10" width="32" height="28" rx="2"/><path d="M8 32l9-9 7 7 5-5 11 11"/><circle cx="31" cy="19" r="3"/></svg>
-              <h3>Ricordi</h3>
-            </div>
+            <h3>Ricordi</h3>
             <p>Racconti e immagini della vita di una volta: la scuola, i mestieri, le feste di paese, la cucina di casa. Un invito a raccontare la propria storia.</p>
           </li>
           <li class="sommario__item">
             <span class="sommario__num" aria-hidden="true">02</span>
-            <div class="sommario__head">
-              <svg class="icon sommario__icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="8" y="8" width="32" height="32" rx="2"/><path d="M8 18.7h32M8 29.3h32M18.7 8v32M29.3 8v32"/><rect x="18.7" y="18.7" width="10.6" height="10.6" fill="currentColor" stroke="none"/></svg>
-              <h3>Quiz e giochi</h3>
-            </div>
+            <h3>Quiz e giochi</h3>
             <p>Proverbi da completare, indovinelli, giochi di parole e domande sul passato, da fare insieme, con calma.</p>
           </li>
           <li class="sommario__item">
             <span class="sommario__num" aria-hidden="true">03</span>
-            <div class="sommario__head">
-              <svg class="icon sommario__icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M18 34V12l20-4v22"/><circle cx="13" cy="34" r="5"/><circle cx="33" cy="30" r="5"/><path d="M18 18l20-4"/></svg>
-              <h3>Canzoni e tradizioni</h3>
-            </div>
+            <h3>Canzoni e tradizioni</h3>
             <p>Ogni mese un tema: la musica di una volta, le ricorrenze del calendario, le usanze delle regioni italiane. Spunti per cantare e ricordare insieme.</p>
           </li>
           <li class="sommario__item">
             <span class="sommario__num" aria-hidden="true">04</span>
-            <div class="sommario__head">
-              <svg class="icon sommario__icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M6 8h24a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H16l-6 6v-6H6a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2z"/><path d="M36 17h6a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-2v6l-6-6H24a2 2 0 0 1-2-2v-1"/></svg>
-              <h3>Spunti di conversazione</h3>
-            </div>
+            <h3>Spunti di conversazione</h3>
             <p>Domande semplici e aperte per avviare un dialogo tra ospiti, con il personale o con i familiari in visita.</p>
           </li>
         </ol>
@@ -161,8 +128,7 @@
     <section class="section section--dark" aria-labelledby="titolo-pagine">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">Anteprima</p>
-          <h2 id="titolo-pagine">Uno sguardo alle pagine</h2>
+                    <h2 id="titolo-pagine">Uno sguardo alle pagine</h2>
           <p>Alcune pagine di esempio. [IMMAGINI DELLE PAGINE REALI DA INSERIRE]</p>
         </div>
         <ul class="samples">
@@ -195,22 +161,21 @@
     <section class="section section--band" aria-labelledby="titolo-staff">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">Per voi</p>
-          <h2 id="titolo-staff">Pensata per chi organizza le attività</h2>
+                    <h2 id="titolo-staff">Pensata per chi organizza le attività</h2>
         </div>
         <ul class="benefits">
           <li class="benefit">
-            <span class="benefit__icon"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="16"/><path d="M24 14v10l7 5"/></svg></span>
+            <svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="16"/><path d="M24 14v10l7 5"/></svg>
             <h3>Meno tempo di preparazione</h3>
             <p>I contenuti arrivano già pronti: niente materiali da cercare, schede da impaginare o temi da inventare da zero.</p>
           </li>
           <li class="benefit">
-            <span class="benefit__icon"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="10" y="8" width="28" height="34" rx="2"/><path d="M16 18l3 3 5-6M16 30l3 3 5-6M28 18h4M28 30h4"/></svg></span>
+            <svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="10" y="8" width="28" height="34" rx="2"/><path d="M16 18l3 3 5-6M16 30l3 3 5-6M28 18h4M28 30h4"/></svg>
             <h3>Attività pronte da usare</h3>
             <p>Ogni pagina si può proporre così com'è, in gruppo o a tu per tu, scegliendo voi tempi e modi.</p>
           </li>
           <li class="benefit">
-            <span class="benefit__icon"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="8" y="11" width="32" height="29" rx="2"/><path d="M8 19h32M16 7v8M32 7v8"/><circle cx="24" cy="29" r="3" fill="currentColor" stroke="none"/></svg></span>
+            <svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="8" y="11" width="32" height="29" rx="2"/><path d="M8 19h32M16 7v8M32 7v8"/><circle cx="24" cy="29" r="3" fill="currentColor" stroke="none"/></svg>
             <h3>Un appuntamento ogni mese</h3>
             <p>Un numero nuovo ogni mese dà ritmo al calendario delle attività, e qualcosa da aspettare insieme.</p>
           </li>
@@ -222,8 +187,7 @@
     <section class="section" id="come-funziona" aria-labelledby="titolo-funziona">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">Tre passaggi</p>
-          <h2 id="titolo-funziona">Come funziona</h2>
+                    <h2 id="titolo-funziona">Come funziona</h2>
         </div>
         <ol class="steps">
           <li class="step">
@@ -240,7 +204,7 @@
           </li>
         </ol>
         <div class="promise">
-          <p>Nessun costo, nessun impegno, nessun dato degli ospiti.</p>
+          <p>Nessun costo, nessun impegno, nessun dato degli ospiti</p>
           <a class="button" href="#richiesta">Richiedi una copia gratuita</a>
         </div>
       </div>
@@ -292,8 +256,7 @@
     <section class="request" id="richiesta" aria-labelledby="titolo-richiesta">
       <div class="container request__grid">
         <div class="request__intro">
-          <p class="eyebrow">Copia di prova</p>
-          <h2 id="titolo-richiesta">Richiedete la vostra copia gratuita</h2>
+                    <h2 id="titolo-richiesta">Richiedete la vostra copia gratuita</h2>
           <p>Compilate il modulo: vi ricontatteremo entro [TEMPI DI RISPOSTA] per confermare l'indirizzo di spedizione.</p>
           <h3 class="visually-hidden">Cosa succede dopo l'invio</h3>
           <ol class="next-steps">
@@ -405,7 +368,7 @@
 
             <div class="form__submit">
               <button class="button button--large" type="submit" data-sending-text="Invio in corso…">Richiedi una copia gratuita</button>
-              <p class="form__reassure"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><rect x="4" y="9" width="12" height="8" rx="1.5"/><path d="M7 9V6.5a3 3 0 0 1 6 0V9"/></svg>Usiamo questi dati solo per spedirvi la copia e ricontattarvi.</p>
+              <p class="form__reassure"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg>Usiamo questi dati solo per spedirvi la copia e ricontattarvi.</p>
             </div>
           </div>
         </form>

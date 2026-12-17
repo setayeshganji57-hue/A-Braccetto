@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
   <!-- PLACEHOLDER: replace this file with a real page image (see README.md, step 4) -->
   <rect width="600" height="800" fill="#FFFDF8"/>
-  <text x="56" y="74" font-family="Arial, sans-serif" font-size="15" letter-spacing="3" fill="#5F6B3C">A BRACCETTO</text>
-  <text x="544" y="74" text-anchor="end" font-family="Arial, sans-serif" font-size="15" letter-spacing="3" fill="#5F6B3C">QUIZ E GIOCHI</text>
+  <text x="56" y="74" font-family="Arial, sans-serif" font-size="17" fill="#5F6B3C">A Braccetto</text>
+  <text x="544" y="74" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#5F6B3C">Quiz e giochi</text>
   <line x1="56" y1="90" x2="544" y2="90" stroke="#5F6B3C" stroke-width="1.5"/>
   <text x="56" y="168" font-family="Georgia, serif" font-size="64" font-weight="bold" fill="#A8452F">02</text>
   <text x="56" y="222" font-family="Georgia, serif" font-size="40" font-weight="bold" fill="#3A2A20">Quiz e giochi</text>
   <rect x="56" y="252" width="488" height="250" rx="4" fill="#E9EBDD"/>
   <g transform="translate(300 377)">
     <rect x="-170" y="-46" width="340" height="92" rx="6" fill="#FFFDF8" stroke="#A8452F" stroke-width="2" stroke-dasharray="7 5"/>
-    <text y="-8" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-style="italic" fill="#3A2A20">Pagina di esempio</text>
-    <text y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" letter-spacing="1" fill="#9A3A26">[IMMAGINE DA INSERIRE]</text>
+    <text y="-8" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#3A2A20">Pagina di esempio</text>
+    <text y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#9A3A26">[IMMAGINE DA INSERIRE]</text>
   </g>
   <g fill="#E2D6C3">
     <rect x="56" y="536" width="230" height="12" rx="3"/><rect x="56" y="560" width="215" height="12" rx="3"/>
