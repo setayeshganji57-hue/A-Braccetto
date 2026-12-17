@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>A Braccetto – Rivista mensile per RSA e case di riposo</title>
   <meta name="description" content="A Braccetto è una rivista mensile stampata per gli ospiti di RSA e case di riposo: ricordi, giochi, canzoni e tradizioni, spunti di conversazione. Richiedete una copia gratuita.">
+  <meta name="theme-color" content="#FAF5EC">
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -23,7 +24,14 @@
         </svg>
         A Braccetto
       </a>
-      <a class="button button--small" href="#richiesta">Richiedi una copia</a>
+      <nav class="site-nav" aria-label="Sezioni della pagina">
+        <ul>
+          <li><a href="#dentro">Cosa c'è dentro</a></li>
+          <li><a href="#come-funziona">Come funziona</a></li>
+          <li><a href="#domande">Domande</a></li>
+        </ul>
+      </nav>
+      <a class="button button--header" href="#richiesta">Copia gratuita</a>
     </div>
   </header>
 
@@ -33,79 +41,153 @@
     <section class="hero" aria-labelledby="titolo-hero">
       <div class="container hero__grid">
         <div>
-          <span class="eyebrow">Rivista mensile per RSA e case di riposo</span>
+          <p class="eyebrow">Rivista mensile per RSA e case di riposo</p>
           <h1 id="titolo-hero">Una rivista da sfogliare insieme, ogni mese</h1>
           <p class="hero__lead">A Braccetto è una rivista stampata pensata per gli ospiti delle RSA e delle case di riposo: ricordi, giochi, canzoni e tradizioni, spunti per conversare. Per chi organizza le attività in struttura è un appuntamento pronto da proporre, in gruppo o a tu per tu.</p>
           <div class="hero__actions">
-            <a class="button" href="#richiesta">Richiedi una copia gratuita</a>
-            <p class="hero__note">La copia di prova è gratuita e senza impegno.</p>
+            <a class="button button--large" href="#richiesta">
+              Richiedi una copia gratuita
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="hero__secondary" href="#dentro">Scoprite cosa c'è dentro</a>
           </div>
         </div>
 
-        <!-- Illustrative cover, drawn with CSS: no photo -->
-        <div class="cover" role="img" aria-label="Illustrazione della copertina di A Braccetto, con le sezioni Ricordi, Quiz e giochi, Canzoni e tradizioni, Spunti di conversazione">
-          <div class="cover__top"><span>Rivista mensile</span><span>Copia di prova</span></div>
-          <div class="cover__title">A Braccetto</div>
-          <div class="cover__subtitle">Da sfogliare insieme</div>
-          <svg class="cover__motif" viewBox="0 0 120 80" aria-hidden="true" focusable="false">
-            <path class="leaf-stem" d="M8 70 C 40 62, 80 58, 112 64"/>
-            <ellipse class="leaf" cx="30" cy="61" rx="7" ry="3" transform="rotate(-25 30 61)"/>
-            <ellipse class="leaf" cx="52" cy="62" rx="7" ry="3" transform="rotate(20 52 62)"/>
-            <ellipse class="leaf" cx="72" cy="57" rx="7" ry="3" transform="rotate(-20 72 57)"/>
-            <ellipse class="leaf" cx="92" cy="62" rx="7" ry="3" transform="rotate(20 92 62)"/>
-            <circle class="ring-a ring--big" cx="47" cy="30" r="20"/>
-            <circle class="ring-b ring--big" cx="73" cy="30" r="20"/>
-            <path class="ring-a ring--big" d="M60 14.84 A20 20 0 0 1 67 30"/>
-          </svg>
-          <div class="cover__list">
-            <span>Ricordi</span>
-            <span>Quiz e giochi</span>
-            <span>Canzoni e tradizioni</span>
-            <span>Spunti di conversazione</span>
+        <!-- Illustration drawn with CSS and SVG: no photo -->
+        <div class="stack" role="img" aria-label="Illustrazione: la copertina di un numero di A Braccetto, con i titoli La scuola di una volta, Proverbi da completare, La musica di una volta e Domande per avviare un dialogo, e il bollino Copia di prova gratuita">
+          <div class="stack__page stack__page--back"></div>
+          <div class="stack__page stack__page--middle"></div>
+          <div class="cover">
+            <div class="cover__top"><span>Rivista mensile</span></div>
+            <div class="cover__title">A Braccetto</div>
+            <div class="cover__subtitle">Da sfogliare insieme</div>
+            <div class="cover__story">
+              <span class="cover__num">01</span>
+              <span class="cover__kicker">Ricordi</span>
+              <span class="cover__headline">La scuola di una volta</span>
+              <svg class="cover__drawing" viewBox="0 0 120 96" aria-hidden="true" focusable="false">
+                <rect class="slate" x="14" y="22" width="92" height="64" rx="3"/>
+                <rect x="10" y="18" width="100" height="72" rx="5"/>
+                <path d="M44 18 L60 4 L76 18"/>
+                <path class="chalk" d="M26 40c6-6 10 6 16 0s10 6 16 0M26 56h40M26 68h28"/>
+              </svg>
+            </div>
+            <ul class="cover__lines">
+              <li><b>02</b>Proverbi da completare</li>
+              <li><b>03</b>La musica di una volta</li>
+              <li><b>04</b>Domande per avviare un dialogo</li>
+            </ul>
           </div>
+          <div class="stamp"><span>Copia di prova</span><strong>gratuita</strong></div>
         </div>
       </div>
     </section>
 
-    <!-- ===================== COSA C'È DENTRO ===================== -->
-    <section class="section section--band" aria-labelledby="titolo-dentro">
+    <!-- ===================== EMPATIA ===================== -->
+    <section class="empathy" aria-labelledby="titolo-empatia">
       <div class="container">
-        <div class="section__intro">
-          <span class="ornament" aria-hidden="true"></span>
+        <h2 id="titolo-empatia" class="empathy__quote">Il tempo per preparare è poco. <span>La voglia di proporre qualcosa di bello, tanta.</span></h2>
+        <p class="empathy__text">Chi organizza le attività in struttura lo sa: ogni settimana servono temi nuovi, materiali da preparare, idee da adattare al gruppo. A Braccetto vi porta ogni mese contenuti già pronti e curati, da sfogliare insieme agli ospiti.</p>
+      </div>
+    </section>
+
+    <!-- ===================== SOMMARIO: COSA C'È DENTRO ===================== -->
+    <section class="section" id="dentro" aria-labelledby="titolo-dentro">
+      <div class="container sommario-layout">
+        <div class="section-head">
+          <p class="eyebrow">Sommario</p>
           <h2 id="titolo-dentro">Cosa trovate in ogni numero</h2>
           <p>Quattro sezioni riconoscibili, che tornano ogni mese con temi nuovi.</p>
         </div>
-        <ul class="card-grid">
-          <li class="card">
-            <span class="card__number" aria-hidden="true">Sezione 1</span>
+        <ol class="sommario">
+          <li class="sommario__item">
+            <span class="sommario__num" aria-hidden="true">01</span>
             <h3>Ricordi</h3>
             <p>Racconti e immagini della vita di una volta: la scuola, i mestieri, le feste di paese, la cucina di casa. Un invito a raccontare la propria storia.</p>
           </li>
-          <li class="card">
-            <span class="card__number" aria-hidden="true">Sezione 2</span>
+          <li class="sommario__item">
+            <span class="sommario__num" aria-hidden="true">02</span>
             <h3>Quiz e giochi</h3>
             <p>Proverbi da completare, indovinelli, giochi di parole e domande sul passato, da fare insieme, con calma.</p>
           </li>
-          <li class="card">
-            <span class="card__number" aria-hidden="true">Sezione 3</span>
+          <li class="sommario__item">
+            <span class="sommario__num" aria-hidden="true">03</span>
             <h3>Canzoni e tradizioni</h3>
             <p>Ogni mese un tema: la musica di una volta, le ricorrenze del calendario, le usanze delle regioni italiane. Spunti per cantare e ricordare insieme.</p>
           </li>
-          <li class="card">
-            <span class="card__number" aria-hidden="true">Sezione 4</span>
+          <li class="sommario__item">
+            <span class="sommario__num" aria-hidden="true">04</span>
             <h3>Spunti di conversazione</h3>
             <p>Domande semplici e aperte per avviare un dialogo tra ospiti, con il personale o con i familiari in visita.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== PAGINE DI ESEMPIO ===================== -->
+    <section class="section section--dark" aria-labelledby="titolo-pagine">
+      <div class="container">
+        <div class="section-head">
+                    <h2 id="titolo-pagine">Uno sguardo alle pagine</h2>
+          <p>Alcune pagine di esempio. [IMMAGINI DELLE PAGINE REALI DA INSERIRE]</p>
+        </div>
+        <ul class="samples">
+          <li>
+            <figure class="sample">
+              <img src="images/esempio-ricordi.svg" width="600" height="800" loading="lazy"
+                   alt="Segnaposto: qui comparirà l'anteprima di una pagina della sezione Ricordi.">
+              <figcaption><span>Sezione 01</span>Una pagina della sezione Ricordi</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="sample">
+              <img src="images/esempio-giochi.svg" width="600" height="800" loading="lazy"
+                   alt="Segnaposto: qui comparirà l'anteprima di una pagina di quiz e giochi.">
+              <figcaption><span>Sezione 02</span>Una pagina di quiz e giochi</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="sample">
+              <img src="images/esempio-conversazione.svg" width="600" height="800" loading="lazy"
+                   alt="Segnaposto: qui comparirà l'anteprima di una pagina di spunti di conversazione.">
+              <figcaption><span>Sezione 04</span>Una pagina di spunti di conversazione</figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== PER LO STAFF ===================== -->
+    <section class="section section--band" aria-labelledby="titolo-staff">
+      <div class="container">
+        <div class="section-head">
+                    <h2 id="titolo-staff">Pensata per chi organizza le attività</h2>
+        </div>
+        <ul class="benefits">
+          <li class="benefit">
+            <svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="16"/><path d="M24 14v10l7 5"/></svg>
+            <h3>Meno tempo di preparazione</h3>
+            <p>I contenuti arrivano già pronti: niente materiali da cercare, schede da impaginare o temi da inventare da zero.</p>
+          </li>
+          <li class="benefit">
+            <svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="10" y="8" width="28" height="34" rx="2"/><path d="M16 18l3 3 5-6M16 30l3 3 5-6M28 18h4M28 30h4"/></svg>
+            <h3>Attività pronte da usare</h3>
+            <p>Ogni pagina si può proporre così com'è, in gruppo o a tu per tu, scegliendo voi tempi e modi.</p>
+          </li>
+          <li class="benefit">
+            <svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="8" y="11" width="32" height="29" rx="2"/><path d="M8 19h32M16 7v8M32 7v8"/><circle cx="24" cy="29" r="3" fill="currentColor" stroke="none"/></svg>
+            <h3>Un appuntamento ogni mese</h3>
+            <p>Un numero nuovo ogni mese dà ritmo al calendario delle attività, e qualcosa da aspettare insieme.</p>
           </li>
         </ul>
       </div>
     </section>
 
     <!-- ===================== COME FUNZIONA ===================== -->
-    <section class="section" aria-labelledby="titolo-funziona">
+    <section class="section" id="come-funziona" aria-labelledby="titolo-funziona">
       <div class="container">
-        <div class="section__intro">
-          <span class="ornament" aria-hidden="true"></span>
-          <h2 id="titolo-funziona">Come funziona</h2>
+        <div class="section-head">
+                    <h2 id="titolo-funziona">Come funziona</h2>
         </div>
         <ol class="steps">
           <li class="step">
@@ -121,73 +203,19 @@
             <p>Sfogliatela insieme, poi diteci cosa ne pensate. Se vi è utile, parliamo di come riceverla ogni mese.</p>
           </li>
         </ol>
-      </div>
-    </section>
-
-    <!-- ===================== PER LO STAFF ===================== -->
-    <section class="section section--band" aria-labelledby="titolo-staff">
-      <div class="container">
-        <div class="section__intro">
-          <span class="ornament" aria-hidden="true"></span>
-          <h2 id="titolo-staff">Pensata per chi organizza le attività</h2>
+        <div class="promise">
+          <p>Nessun costo, nessun impegno, nessun dato degli ospiti</p>
+          <a class="button" href="#richiesta">Richiedi una copia gratuita</a>
         </div>
-        <ul class="benefits">
-          <li class="benefit">
-            <h3>Meno tempo di preparazione</h3>
-            <p>I contenuti arrivano già pronti: niente materiali da cercare, schede da impaginare o temi da inventare da zero.</p>
-          </li>
-          <li class="benefit">
-            <h3>Attività pronte da usare</h3>
-            <p>Ogni pagina si può proporre così com'è, in gruppo o a tu per tu, scegliendo voi tempi e modi.</p>
-          </li>
-          <li class="benefit">
-            <h3>Un appuntamento ogni mese</h3>
-            <p>Un numero nuovo ogni mese dà ritmo al calendario delle attività, e qualcosa da aspettare insieme.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ===================== PAGINE DI ESEMPIO ===================== -->
-    <section class="section" aria-labelledby="titolo-pagine">
-      <div class="container">
-        <div class="section__intro">
-          <span class="ornament" aria-hidden="true"></span>
-          <h2 id="titolo-pagine">Uno sguardo alle pagine</h2>
-          <p>Alcune pagine di esempio. [IMMAGINI DELLE PAGINE REALI DA INSERIRE]</p>
-        </div>
-        <ul class="samples">
-          <li>
-            <figure class="sample">
-              <img src="images/esempio-ricordi.svg" width="600" height="800" loading="lazy"
-                   alt="Segnaposto: qui comparirà l'anteprima di una pagina della sezione Ricordi.">
-              <figcaption>Una pagina della sezione Ricordi</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure class="sample">
-              <img src="images/esempio-giochi.svg" width="600" height="800" loading="lazy"
-                   alt="Segnaposto: qui comparirà l'anteprima di una pagina di quiz e giochi.">
-              <figcaption>Una pagina di quiz e giochi</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure class="sample">
-              <img src="images/esempio-conversazione.svg" width="600" height="800" loading="lazy"
-                   alt="Segnaposto: qui comparirà l'anteprima di una pagina di spunti di conversazione.">
-              <figcaption>Una pagina di spunti di conversazione</figcaption>
-            </figure>
-          </li>
-        </ul>
       </div>
     </section>
 
     <!-- ===================== FAQ ===================== -->
-    <section class="section section--band" aria-labelledby="titolo-faq">
-      <div class="container faq__layout">
-        <div class="section__intro">
-          <span class="ornament" aria-hidden="true"></span>
-          <h2 id="titolo-faq">Domande frequenti</h2>
+    <section class="section section--band" id="domande" aria-labelledby="titolo-faq">
+      <div class="container faq-layout">
+        <div class="section-head">
+          <p class="eyebrow">Domande frequenti</p>
+          <h2 id="titolo-faq">Le risposte, prima di richiederla</h2>
         </div>
         <div class="faq">
           <details>
@@ -225,31 +253,43 @@
     </section>
 
     <!-- ===================== MODULO DI RICHIESTA ===================== -->
-    <section class="section" id="richiesta" aria-labelledby="titolo-richiesta">
-      <div class="container container--narrow">
-        <span class="ornament" aria-hidden="true"></span>
-        <h2 id="titolo-richiesta">Richiedete la vostra copia gratuita</h2>
-        <p>Compilate il modulo: vi ricontatteremo entro [TEMPI DI RISPOSTA] per confermare l'indirizzo di spedizione.</p>
+    <section class="request" id="richiesta" aria-labelledby="titolo-richiesta">
+      <div class="container request__grid">
+        <div class="request__intro">
+                    <h2 id="titolo-richiesta">Richiedete la vostra copia gratuita</h2>
+          <p>Compilate il modulo: vi ricontatteremo entro [TEMPI DI RISPOSTA] per confermare l'indirizzo di spedizione.</p>
+          <h3 class="visually-hidden">Cosa succede dopo l'invio</h3>
+          <ol class="next-steps">
+            <li>Vi scriviamo per confermare l'indirizzo della struttura.</li>
+            <li>Spediamo per posta un numero completo di A Braccetto.</li>
+            <li>La provate con i vostri ospiti, senza alcun impegno.</li>
+          </ol>
+          <p class="vision">Immaginate la prossima attività: la rivista aperta sul tavolo, una canzone che qualcuno riconosce, una storia da raccontare.</p>
+        </div>
 
-        <!--
-          Netlify Forms: the attributes data-netlify, netlify-honeypot and the
-          hidden "form-name" field must stay as they are. After sending,
-          visitors are taken to grazie.html (the "action" attribute).
-        -->
-        <form class="form" name="richiesta-copia" method="POST" action="grazie.html"
-              data-netlify="true" netlify-honeypot="bot-field" data-validate>
-          <input type="hidden" name="form-name" value="richiesta-copia">
+        <form class="form" name="richiesta-copia" method="POST" action="https://api.web3forms.com/submit"
+              data-validate data-success-page="grazie.html">
+          <input type="hidden" name="access_key" value="[WEB3FORMS_ACCESS_KEY]">
+          <input type="hidden" name="subject" value="Nuova richiesta di copia gratuita – A Braccetto">
+          <input type="hidden" name="from_name" value="Sito A Braccetto">
 
-          <!-- Anti-spam field: invisible to people, only bots fill it in -->
+          <!-- Anti-spam field: invisible to people, only bots tick it -->
           <p class="honeypot" aria-hidden="true">
-            <label>Non compilate questo campo: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+            <label>Non selezionate questa casella: <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label>
           </p>
+
+          <h3 class="form__title">Modulo di richiesta</h3>
 
           <!-- Error summary, filled in by js/form.js -->
           <div class="form__errors" id="form-errori" tabindex="-1" hidden>
             <h3>Controllate questi campi:</h3>
             <ul></ul>
           </div>
+
+          <!-- Message shown if sending fails, filled in by js/form.js -->
+          <div class="form__status" id="form-stato" role="alert"
+               data-msg-failed="Non è stato possibile inviare la richiesta. Controllate la connessione e riprovate tra qualche minuto, oppure scriveteci a [EMAIL DI CONTATTO]."
+               data-msg-not-configured="Il modulo non è ancora attivo: manca la chiave del servizio di invio (vedi README.md)."></div>
 
           <p class="form__required-note">I campi contrassegnati con <span class="req" aria-hidden="true">*</span><span class="visually-hidden">asterisco</span> sono obbligatori.</p>
 
@@ -327,7 +367,8 @@
             </div>
 
             <div class="form__submit">
-              <button class="button" type="submit">Richiedi una copia gratuita</button>
+              <button class="button button--large" type="submit" data-sending-text="Invio in corso…">Richiedi una copia gratuita</button>
+              <p class="form__reassure"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg>Usiamo questi dati solo per spedirvi la copia e ricontattarvi.</p>
             </div>
           </div>
         </form>
@@ -339,10 +380,32 @@
   <!-- ===================== FOOTER ===================== -->
   <footer class="site-footer">
     <div class="container">
-      <p class="site-footer__name">A Braccetto</p>
-      <p>Rivista mensile di intrattenimento e conversazione per RSA e case di riposo.</p>
-      <p class="site-footer__legal">[RAGIONE SOCIALE] · P. IVA [PARTITA IVA] · [INDIRIZZO SEDE] · [EMAIL DI CONTATTO]</p>
-      <p><a href="privacy.html">Informativa privacy</a></p>
+      <div class="site-footer__grid">
+        <div>
+          <a class="logo" href="index.html">
+            <svg class="logo__mark" viewBox="0 0 48 30" aria-hidden="true" focusable="false">
+              <circle class="ring-a" cx="17" cy="15" r="11"/>
+              <circle class="ring-b" cx="31" cy="15" r="11"/>
+              <path class="ring-a" d="M24 6.51 A11 11 0 0 1 28 15"/>
+            </svg>
+            A Braccetto
+          </a>
+          <p class="site-footer__tagline">Rivista mensile di intrattenimento e conversazione per RSA e case di riposo.</p>
+        </div>
+        <nav aria-label="Link utili">
+          <ul class="site-footer__links">
+            <li><a href="#richiesta">Richiedi una copia gratuita</a></li>
+            <li><a href="#domande">Domande frequenti</a></li>
+            <li><a href="privacy.html">Informativa privacy</a></li>
+          </ul>
+        </nav>
+        <div>
+          <p>Scriveteci:<br>[EMAIL DI CONTATTO]</p>
+        </div>
+      </div>
+      <div class="site-footer__legal">
+        <p>[RAGIONE SOCIALE] · P. IVA [PARTITA IVA] · [INDIRIZZO SEDE]</p>
+      </div>
     </div>
   </footer>
 

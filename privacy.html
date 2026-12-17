@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Informativa privacy (bozza) – A Braccetto</title>
   <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FAF5EC">
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -22,7 +23,14 @@
         </svg>
         A Braccetto
       </a>
-      <a class="button button--small" href="index.html#richiesta">Richiedi una copia</a>
+      <nav class="site-nav" aria-label="Sezioni del sito">
+        <ul>
+          <li><a href="index.html#dentro">Cosa c'è dentro</a></li>
+          <li><a href="index.html#come-funziona">Come funziona</a></li>
+          <li><a href="index.html#domande">Domande</a></li>
+        </ul>
+      </nav>
+      <a class="button button--header" href="index.html#richiesta">Copia gratuita</a>
     </div>
   </header>
 
@@ -67,7 +75,7 @@
 
         <h2>5. Come e dove sono trattati i dati</h2>
         <p>I dati sono trattati con strumenti elettronici e con misure adeguate a proteggerli. Possono accedervi solo le persone autorizzate da [RAGIONE SOCIALE].</p>
-        <p>Il sito e il modulo sono gestiti tramite il servizio Netlify (Netlify, Inc.), che conserva le richieste inviate in qualità di responsabile del trattamento. Ciò può comportare un trasferimento di dati verso gli Stati Uniti, sulla base di [DA VERIFICARE: EU-U.S. Data Privacy Framework e/o clausole contrattuali standard].</p>
+        <p>Il sito è ospitato dal servizio Vercel (Vercel Inc., Stati Uniti). Le richieste inviate con il modulo sono trasmesse tramite il servizio Web3Forms ([DA VERIFICARE: denominazione e sede del fornitore]), che le inoltra via email a [RAGIONE SOCIALE]. Entrambi agiscono in qualità di responsabili del trattamento. Ciò può comportare un trasferimento di dati fuori dall'Unione europea, sulla base di [DA VERIFICARE: EU-U.S. Data Privacy Framework e/o clausole contrattuali standard, per ciascun fornitore].</p>
         <p>Altri fornitori che potrebbero trattare i dati: [FORNITORE EMAIL], [SERVIZIO DI SPEDIZIONE].</p>
 
         <h2>6. Per quanto tempo conserviamo i dati</h2>
@@ -87,10 +95,32 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p class="site-footer__name">A Braccetto</p>
-      <p>Rivista mensile di intrattenimento e conversazione per RSA e case di riposo.</p>
-      <p class="site-footer__legal">[RAGIONE SOCIALE] · P. IVA [PARTITA IVA] · [INDIRIZZO SEDE] · [EMAIL DI CONTATTO]</p>
-      <p><a href="privacy.html" aria-current="page">Informativa privacy</a></p>
+      <div class="site-footer__grid">
+        <div>
+          <a class="logo" href="index.html">
+            <svg class="logo__mark" viewBox="0 0 48 30" aria-hidden="true" focusable="false">
+              <circle class="ring-a" cx="17" cy="15" r="11"/>
+              <circle class="ring-b" cx="31" cy="15" r="11"/>
+              <path class="ring-a" d="M24 6.51 A11 11 0 0 1 28 15"/>
+            </svg>
+            A Braccetto
+          </a>
+          <p class="site-footer__tagline">Rivista mensile di intrattenimento e conversazione per RSA e case di riposo.</p>
+        </div>
+        <nav aria-label="Link utili">
+          <ul class="site-footer__links">
+            <li><a href="index.html#richiesta">Richiedi una copia gratuita</a></li>
+            <li><a href="index.html#domande">Domande frequenti</a></li>
+            <li><a href="privacy.html" aria-current="page">Informativa privacy</a></li>
+          </ul>
+        </nav>
+        <div>
+          <p>Scriveteci:<br>[EMAIL DI CONTATTO]</p>
+        </div>
+      </div>
+      <div class="site-footer__legal">
+        <p>[RAGIONE SOCIALE] · P. IVA [PARTITA IVA] · [INDIRIZZO SEDE]</p>
+      </div>
     </div>
   </footer>
 

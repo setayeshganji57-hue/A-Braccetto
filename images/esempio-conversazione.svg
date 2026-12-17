@@ -1,23 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
-  <!-- PLACEHOLDER: replace this file with a real page image (see README.md) -->
+  <!-- PLACEHOLDER: replace this file with a real page image (see README.md, step 4) -->
   <rect width="600" height="800" fill="#FFFDF8"/>
-  <rect x="24" y="24" width="552" height="752" fill="none" stroke="#5F6B3C" stroke-width="2" stroke-dasharray="10 8"/>
-  <text x="60" y="88" font-family="Georgia, serif" font-size="20" letter-spacing="3" fill="#5F6B3C">A BRACCETTO · CONVERSAZIONE</text>
-  <line x1="60" y1="106" x2="540" y2="106" stroke="#5F6B3C" stroke-width="2"/>
-  <rect x="60" y="136" width="480" height="250" fill="#F2E9DA"/>
-  <line x1="60" y1="136" x2="540" y2="386" stroke="#E2D6C3" stroke-width="2"/>
-  <line x1="540" y1="136" x2="60" y2="386" stroke="#E2D6C3" stroke-width="2"/>
-  <g fill="#E2D6C3">
-    <rect x="60" y="420" width="480" height="14" rx="4"/>
-    <rect x="60" y="450" width="440" height="14" rx="4"/>
-    <rect x="60" y="480" width="470" height="14" rx="4"/>
-    <rect x="60" y="510" width="400" height="14" rx="4"/>
-    <rect x="60" y="560" width="480" height="14" rx="4"/>
-    <rect x="60" y="590" width="450" height="14" rx="4"/>
-    <rect x="60" y="620" width="300" height="14" rx="4"/>
+  <text x="56" y="74" font-family="Arial, sans-serif" font-size="17" fill="#5F6B3C">A Braccetto</text>
+  <text x="544" y="74" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#5F6B3C">Conversazione</text>
+  <line x1="56" y1="90" x2="544" y2="90" stroke="#5F6B3C" stroke-width="1.5"/>
+  <text x="56" y="168" font-family="Georgia, serif" font-size="64" font-weight="bold" fill="#A8452F">04</text>
+  <text x="56" y="222" font-family="Georgia, serif" font-size="40" font-weight="bold" fill="#3A2A20">Conversazione</text>
+  <rect x="56" y="252" width="488" height="250" rx="4" fill="#F2E9DA"/>
+  <g transform="translate(300 377)">
+    <rect x="-170" y="-46" width="340" height="92" rx="6" fill="#FFFDF8" stroke="#A8452F" stroke-width="2" stroke-dasharray="7 5"/>
+    <text y="-8" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#3A2A20">Pagina di esempio</text>
+    <text y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#9A3A26">[IMMAGINE DA INSERIRE]</text>
   </g>
-  <rect x="110" y="200" width="380" height="122" rx="6" fill="#FFFDF8" stroke="#A8452F" stroke-width="2"/>
-  <text x="300" y="240" text-anchor="middle" font-family="Georgia, serif" font-size="18" letter-spacing="2" fill="#5A4637">PAGINA DI ESEMPIO</text>
-  <text x="300" y="276" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#3A2A20">Spunti di conversazione</text>
-  <text x="300" y="306" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#9A3A26">[IMMAGINE DA INSERIRE]</text>
+  <g fill="#E2D6C3">
+    <rect x="56" y="536" width="230" height="12" rx="3"/><rect x="56" y="560" width="215" height="12" rx="3"/>
+    <rect x="56" y="584" width="228" height="12" rx="3"/><rect x="56" y="608" width="190" height="12" rx="3"/>
+    <rect x="56" y="632" width="222" height="12" rx="3"/><rect x="56" y="656" width="160" height="12" rx="3"/>
+    <rect x="314" y="536" width="230" height="12" rx="3"/><rect x="314" y="560" width="220" height="12" rx="3"/>
+    <rect x="314" y="584" width="205" height="12" rx="3"/><rect x="314" y="608" width="228" height="12" rx="3"/>
+    <rect x="314" y="632" width="140" height="12" rx="3"/>
+  </g>
+  <line x1="56" y1="718" x2="544" y2="718" stroke="#E2D6C3" stroke-width="1.5"/>
+  <text x="300" y="748" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#5A4637">04</text>
 </svg>
